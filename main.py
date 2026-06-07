@@ -5,6 +5,7 @@ from src.analytics import Analytics
 from src.report import ReportGenerator
 
 from src.validator import TaskValidator
+from src.visualizer import GanttChartGenerator
 
 def main():
     tasks = load_tasks_from_csv("data/tasks.csv")
@@ -28,6 +29,10 @@ def main():
     report = ReportGenerator(scheduler, analytics)
     report.generate_text_report()
     report.generate_json_report()
+
+    GanttChartGenerator.generate(
+        scheduler.timeline
+    )
 
     print("\n--- VALIDATION REPORT ---")
 
