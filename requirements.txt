@@ -1,2 +1,1 @@
-# No external dependencies required for this project
-# Built using Python standard library only
+matplotlib>=3.8.0
