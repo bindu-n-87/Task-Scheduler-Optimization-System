@@ -5,7 +5,7 @@ from src.scheduler import TaskScheduler
 def main():
     tasks = get_sample_tasks()
 
-    print("\n--- ORIGINAL TASKS ---")
+    print("\n--- INPUT TASKS ---")
     for t in tasks:
         print(t)
 
