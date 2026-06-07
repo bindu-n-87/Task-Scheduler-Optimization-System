@@ -1,11 +1,11 @@
-from data.sample_tasks import get_sample_tasks
+from src.data_loader import load_tasks_from_csv
 from src.sorter import hybrid_sort
 from src.scheduler import TaskScheduler
 from src.analytics import Analytics
 from src.report import ReportGenerator
 
 def main():
-    tasks = get_sample_tasks()
+    tasks = load_tasks_from_csv("data/tasks.csv")
 
     print("\n--- RUNNING TASK SCHEDULER ---")
 
